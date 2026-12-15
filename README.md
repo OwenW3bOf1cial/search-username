@@ -9,7 +9,7 @@ Herramienta en Python para comprobar si un nombre de usuario existe en múltiple
 ## ⚙️ Instalación
 
 ```bash
-git clone https://github.com/TU_USUARIO/search-username.git
+git clone https://github.com/OwenW3bOf1cial/search-username.git
 cd search-username
 pip install -r requirements.txt
 ```
